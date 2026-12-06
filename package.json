@@ -4,7 +4,7 @@
   "private": true,
   "description": "Full-Stack Dental Clinic Management System (React + Vite + Express + PostgreSQL) for GetAIChatBots Case Study",
   "scripts": {
-    "install:all": "npm --prefix server install && npm --prefix client install",
+    "install:all": "npm --prefix server install && npm --prefix client install --include=dev",
     "build": "npm --prefix client run build",
     "start": "npm --prefix server start",
     "dev:server": "npm --prefix server run dev",
@@ -12,6 +12,6 @@
     "seed": "npm --prefix server run seed"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0 <23.0.0"
   }
 }
