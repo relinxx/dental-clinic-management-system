@@ -73,15 +73,15 @@ export default function DashboardPage() {
     <section className="page-stack">
       <div className="page-header">
         <div>
-          <h1>Clinic Dashboard</h1>
-          <p className="muted-text">Daily operational snapshot across doctors and scheduled appointments.</p>
+          <h1>Dashboard</h1>
+          <p className="muted-text">Doctors and scheduled appointments overview.</p>
         </div>
         <div className="header-actions">
           <Link to="/doctors" className="btn btn-secondary btn-md">
-            Manage Doctors
+            Doctors
           </Link>
           <Link to="/appointments" className="btn btn-primary btn-md">
-            Manage Appointments
+            + Book Appointment
           </Link>
         </div>
       </div>

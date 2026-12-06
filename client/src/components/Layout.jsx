@@ -20,14 +20,6 @@ export default function Layout() {
     <div className="app-shell">
       <header className="topbar">
         <div className="topbar-inner">
-          <div className="brand">
-            <span className="brand-mark" aria-hidden="true">BS</span>
-            <div>
-              <strong className="brand-title">BrightSmile Dental</strong>
-              <span className="brand-subtitle">Clinic Management Portal</span>
-            </div>
-          </div>
-
           <nav className="main-nav" aria-label="Primary navigation">
             <NavLink to="/dashboard" className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}>
               Dashboard
@@ -47,7 +39,7 @@ export default function Layout() {
               }`}
             />
             <span>
-              {apiOnline === true ? "API Connected" : apiOnline === false ? "API Offline" : "Checking API"}
+              {apiOnline === true ? "Database online" : apiOnline === false ? "API offline" : "Connecting"}
             </span>
           </div>
         </div>
